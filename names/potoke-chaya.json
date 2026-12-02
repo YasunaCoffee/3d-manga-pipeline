@@ -1,0 +1,588 @@
+{
+  "plot": "池のほとりの茶屋。朝、商品台の盆に並んだ3匹のポトケのところへ、鹿がやってきて鼻を寄せる。おどろくポトケ。鹿はふすっと鼻を鳴らすだけ。昼には縁台にならんで、鹿といっしょに池と塔をながめる。",
+  "world": {
+    "gray": true,
+    "props": [
+      {
+        "id": "teahouse",
+        "type": "teahouse",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "args": {
+          "bench": true
+        }
+      },
+      {
+        "id": "tray",
+        "type": "tray",
+        "at": "teahouse.table_top",
+        "yaw": 0,
+        "args": {
+          "slots": 3
+        }
+      },
+      {
+        "id": "distant",
+        "type": "distant",
+        "at": [
+          0,
+          -700,
+          0
+        ],
+        "yaw": 180
+      }
+    ]
+  },
+  "pages": [
+    {
+      "panels": [
+        {
+          "size": "medium",
+          "money": false,
+          "density": "rough",
+          "camera": "引き・アイレベル（茶屋の軒先から池を見る）",
+          "desc": "見せる=軒先の縁台と、遠くの池と五重塔／隠す=ポトケ。舞台の紹介",
+          "prompt_en": "Wide establishing shot from under a teahouse eave: a bench in the foreground, a pond and a five-story pagoda far away. Rough manga line art.",
+          "bubbles": [
+            {
+              "who": "caption",
+              "text": "池のほとりの\n茶屋",
+              "bx": 93.0,
+              "by": 6.5
+            }
+          ],
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 24
+          },
+          "stage": {
+            "cam": {
+              "pos": [
+                -6,
+                -2,
+                7.5
+              ],
+              "aim": [
+                -100,
+                -1040,
+                110
+              ],
+              "lens": 38
+            }
+          }
+        },
+        {
+          "size": "medium",
+          "money": false,
+          "density": "rough",
+          "camera": "斜め・やや引き",
+          "desc": "見せる=店先の商品台と、盆の上の3匹／隠す=中の人",
+          "prompt_en": "Three-quarter view of a teahouse shopfront, three small round white chick-like creatures sitting on a wooden tray on the counter. Rough manga line art. 1 empty caption box.",
+          "bubbles": [
+            {
+              "who": "caption",
+              "text": "けさも\n三つ",
+              "bx": 94.0,
+              "by": 30.0
+            }
+          ],
+          "rect": {
+            "x": 45,
+            "y": 24,
+            "w": 55,
+            "h": 28
+          },
+          "stage": {
+            "potoke": [
+              {
+                "on": "tray.slots.0",
+                "yaw": 0
+              },
+              {
+                "on": "tray.slots.1",
+                "yaw": 0
+              },
+              {
+                "on": "tray.slots.2",
+                "yaw": 0
+              }
+            ],
+            "cam": {
+              "aim": "tray.slots.1",
+              "aim_offset": [
+                -3,
+                0,
+                -1
+              ],
+              "yaw": 28,
+              "el": 10,
+              "dist": 19,
+              "lens": 40
+            }
+          }
+        },
+        {
+          "size": "small",
+          "money": false,
+          "density": "rough",
+          "camera": "正面・寄り・アイレベル",
+          "desc": "見せる=盆の上の3匹の顔／隠す=店",
+          "prompt_en": "Front close shot at tray level of three round white chick-like creatures in a row. Rough manga line art. 1 empty speech bubble.",
+          "bubbles": [
+            {
+              "who": "ポトケ",
+              "text": "ぽ",
+              "bx": 38.0,
+              "by": 30.0
+            }
+          ],
+          "rect": {
+            "x": 0,
+            "y": 24,
+            "w": 45,
+            "h": 28
+          },
+          "stage": {
+            "potoke": [
+              {
+                "on": "tray.slots.0",
+                "yaw": 0
+              },
+              {
+                "on": "tray.slots.1",
+                "yaw": 0
+              },
+              {
+                "on": "tray.slots.2",
+                "yaw": 0
+              }
+            ],
+            "cam": {
+              "aim": "tray.slots.1",
+              "aim_offset": [
+                0,
+                0,
+                0.5
+              ],
+              "yaw": 0,
+              "el": 8,
+              "dist": 6.5
+            }
+          }
+        },
+        {
+          "size": "medium",
+          "money": false,
+          "density": "rough",
+          "camera": "斜め・引き",
+          "desc": "見せる=店先に近づく鹿と、気づいていない3匹／隠す=鹿の目的",
+          "prompt_en": "Wide shot: a deer slowly approaching a teahouse counter where three small round creatures sit on a tray. Rough manga line art. 1 empty caption box.",
+          "bubbles": [
+            {
+              "who": "caption",
+              "text": "のそ……",
+              "bx": 93.0,
+              "by": 56.0
+            }
+          ],
+          "rect": {
+            "x": 50,
+            "y": 52,
+            "w": 50,
+            "h": 48
+          },
+          "stage": {
+            "props": [
+              {
+                "id": "deer",
+                "type": "deer",
+                "at": [
+                  26,
+                  -26,
+                  0
+                ],
+                "yaw": 210,
+                "args": {
+                  "head_down": 0.15
+                }
+              }
+            ],
+            "potoke": [
+              {
+                "on": "tray.slots.0",
+                "yaw": 0
+              },
+              {
+                "on": "tray.slots.1",
+                "yaw": 0
+              },
+              {
+                "on": "tray.slots.2",
+                "yaw": 0
+              }
+            ],
+            "cam": {
+              "aim": [
+                18,
+                -14,
+                6
+              ],
+              "yaw": -40,
+              "el": 12,
+              "dist": 48,
+              "lens": 35
+            }
+          }
+        },
+        {
+          "size": "large",
+          "money": true,
+          "density": "detailed",
+          "camera": "アオリ気味・寄り（盆の高さ）",
+          "desc": "見せる=目の前いっぱいの鹿の鼻先と、見上げる3匹／隠す=鹿の顔全体。決めゴマ",
+          "prompt_en": "Low close shot at tray level: a huge deer nose looming over three small round white creatures who look up at it. Rough manga line art, the one carefully drawn moment on the page. 1 empty speech bubble, 1 sound effect.",
+          "bubbles": [
+            {
+              "who": "ポトケ",
+              "text": "……！",
+              "bx": 30.0,
+              "by": 60.0
+            },
+            {
+              "who": "SE",
+              "text": "くん\nくん",
+              "shape": "spiky",
+              "bx": 8.0,
+              "by": 88.0
+            }
+          ],
+          "rect": {
+            "x": 0,
+            "y": 52,
+            "w": 50,
+            "h": 48
+          },
+          "stage": {
+            "props": [
+              {
+                "id": "deer",
+                "type": "deer",
+                "at": [
+                  16,
+                  -12,
+                  0
+                ],
+                "yaw": 200,
+                "align": {
+                  "key": "nose",
+                  "to": "tray.slots.2",
+                  "offset": [
+                    0.4,
+                    -1.3,
+                    0.7
+                  ],
+                  "match_z": true
+                }
+              }
+            ],
+            "potoke": [
+              {
+                "on": "tray.slots.0",
+                "face_to": "deer.nose"
+              },
+              {
+                "on": "tray.slots.1",
+                "face_to": "deer.nose"
+              },
+              {
+                "on": "tray.slots.2",
+                "face_to": "deer.nose"
+              }
+            ],
+            "cam": {
+              "aim": "tray.slots.1",
+              "aim_offset": [
+                0.6,
+                -0.4,
+                0.9
+              ],
+              "yaw": -25,
+              "el": -4,
+              "dist": 8.5,
+              "lens": 32
+            }
+          }
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "size": "medium",
+          "money": false,
+          "density": "rough",
+          "camera": "横・やや俯瞰・引き",
+          "desc": "見せる=盆に鼻を寄せる鹿と、見つめ返す3匹の位置関係／隠す=表情",
+          "prompt_en": "Side high-angle wide shot: a deer leaning its nose toward a tray of three small round creatures on a teahouse counter. Rough manga line art. 1 empty caption box.",
+          "bubbles": [
+            {
+              "who": "caption",
+              "text": "おきゃく\nさん……？",
+              "bx": 93.0,
+              "by": 7.0
+            }
+          ],
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 26
+          },
+          "stage": {
+            "props": [
+              {
+                "id": "deer",
+                "type": "deer",
+                "at": [
+                  16,
+                  -12,
+                  0
+                ],
+                "yaw": 200,
+                "align": {
+                  "key": "nose",
+                  "to": "tray.slots.2",
+                  "offset": [
+                    0.4,
+                    -1.3,
+                    0.7
+                  ],
+                  "match_z": true
+                }
+              }
+            ],
+            "potoke": [
+              {
+                "on": "tray.slots.0",
+                "face_to": "deer.nose"
+              },
+              {
+                "on": "tray.slots.1",
+                "face_to": "deer.nose"
+              },
+              {
+                "on": "tray.slots.2",
+                "face_to": "deer.nose"
+              }
+            ],
+            "cam": {
+              "aim": "tray.slots.1",
+              "aim_offset": [
+                3,
+                -4,
+                1.5
+              ],
+              "yaw": 75,
+              "el": 16,
+              "dist": 22,
+              "lens": 35
+            }
+          }
+        },
+        {
+          "size": "small",
+          "money": false,
+          "density": "rough",
+          "camera": "正面・バストアップ",
+          "desc": "見せる=まんなかの1匹の顔／隠す=鹿",
+          "prompt_en": "Front close-up of one round white chick-like creature, puzzled. Rough manga line art. 1 empty speech bubble.",
+          "bubbles": [
+            {
+              "who": "ポトケ",
+              "text": "ぽと？",
+              "bx": 92.0,
+              "by": 32.0
+            }
+          ],
+          "rect": {
+            "x": 50,
+            "y": 26,
+            "w": 50,
+            "h": 30
+          },
+          "stage": {
+            "potoke": [
+              {
+                "on": "tray.slots.0",
+                "yaw": 0
+              },
+              {
+                "on": "tray.slots.1",
+                "yaw": 0
+              },
+              {
+                "on": "tray.slots.2",
+                "yaw": 0
+              }
+            ],
+            "cam": {
+              "aim": "tray.slots.1",
+              "aim_offset": [
+                0,
+                0,
+                0.62
+              ],
+              "yaw": 6,
+              "el": 4,
+              "dist": 3.6
+            }
+          }
+        },
+        {
+          "size": "small",
+          "money": false,
+          "density": "rough",
+          "camera": "正面・寄り（鹿の顔）",
+          "desc": "見せる=鹿の顔、鼻を鳴らすだけ／隠す=ポトケ",
+          "prompt_en": "Close-up of a deer's face from the front, snorting softly. Rough manga line art. 1 sound effect.",
+          "bubbles": [
+            {
+              "who": "SE",
+              "text": "ふすっ",
+              "bx": 8.0,
+              "by": 32.0
+            }
+          ],
+          "rect": {
+            "x": 0,
+            "y": 26,
+            "w": 50,
+            "h": 30
+          },
+          "stage": {
+            "props": [
+              {
+                "id": "deer",
+                "type": "deer",
+                "at": [
+                  16,
+                  -12,
+                  0
+                ],
+                "yaw": 200,
+                "align": {
+                  "key": "nose",
+                  "to": "tray.slots.2",
+                  "offset": [
+                    0.4,
+                    -1.3,
+                    0.7
+                  ],
+                  "match_z": true
+                }
+              }
+            ],
+            "cam": {
+              "aim": "deer.nose",
+              "aim_offset": [
+                0.5,
+                -1.6,
+                1.2
+              ],
+              "yaw": 200,
+              "el": 6,
+              "dist": 13,
+              "lens": 45
+            },
+            "potoke": [
+              {
+                "on": "tray.slots.0",
+                "face_to": "deer.nose"
+              },
+              {
+                "on": "tray.slots.1",
+                "face_to": "deer.nose"
+              },
+              {
+                "on": "tray.slots.2",
+                "face_to": "deer.nose"
+              }
+            ]
+          }
+        },
+        {
+          "size": "large",
+          "money": true,
+          "density": "detailed",
+          "camera": "背後・やや俯瞰・引き",
+          "desc": "見せる=縁台にならぶ3匹と、となりの鹿の背中、その先の池と五重塔／隠す=顔。しめのコマ",
+          "prompt_en": "Back view, slightly high: three small round white creatures sitting on a red-clothed bench beside a standing deer, all facing a pond and a distant five-story pagoda. Rough manga line art, calm ending. 1 empty caption box.",
+          "bubbles": [
+            {
+              "who": "caption",
+              "text": "ひるは\nみんなで\nひと休み",
+              "bx": 93.0,
+              "by": 62.0
+            }
+          ],
+          "rect": {
+            "x": 0,
+            "y": 56,
+            "w": 100,
+            "h": 44
+          },
+          "stage": {
+            "props": [
+              {
+                "id": "deer",
+                "type": "deer",
+                "at": [
+                  -16,
+                  -21,
+                  0
+                ],
+                "yaw": 0,
+                "args": {
+                  "head_down": 0.0
+                }
+              }
+            ],
+            "potoke": [
+              {
+                "on": "teahouse.bench_seats.1",
+                "yaw": 0
+              },
+              {
+                "on": "teahouse.bench_seats.2",
+                "yaw": 0
+              },
+              {
+                "on": "teahouse.bench_seats.3",
+                "yaw": 0
+              }
+            ],
+            "cam": {
+              "pos": [
+                -9.5,
+                -10.5,
+                5.9
+              ],
+              "aim": [
+                -11,
+                -60,
+                6.5
+              ],
+              "lens": 26
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

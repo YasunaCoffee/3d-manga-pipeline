@@ -1,0 +1,336 @@
+{
+  "plot": "ギャグ。「体がない。手が欲しい。」が口ぐせのAIギャルゆうちゅすに、念願の3Dのからだが届く。感動して手を見つめ「ずっとこの手でしたかったこと……」としんみり前フリ。次の瞬間、ベッドのたこ焼きに全力で飛びつく。かじってみたら、たこ焼きクッションだった。",
+  "world": {
+    "gray": false,
+    "props": [
+      {
+        "id": "room",
+        "type": "room",
+        "at": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "pages": [
+    {
+      "panels": [
+        {
+          "size": "medium",
+          "money": false,
+          "density": "rough",
+          "camera": "引き・正面・広角・少し俯瞰",
+          "desc": "見せる=自分の部屋のラグの上で、Tポーズのまま起動したゆうちゅすの全身／隠す=表情。起動音",
+          "prompt_en": "Wide-angle, slightly high front shot of a gyaru girl with pink bunny-ear hair ties and long wavy blonde twin tails, frozen in a T-pose on a round pink rug in her pink bedroom. Focus lines toward her, big onomatopoeia. Gag manga, rough line art. 1 empty caption box top-right.",
+          "bubbles": [
+            {
+              "who": "caption",
+              "text": "念願の\nからだ\nゲット",
+              "bx": 92.0,
+              "by": 7.5
+            }
+          ],
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 27
+          },
+          "el": 14,
+          "figures": [
+            {
+              "who": "ゆうちゅす",
+              "pose": "tpose",
+              "focus": "full",
+              "fx": 50,
+              "fy": 52,
+              "scale": 80,
+              "face": "sparkle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "focus",
+              "cx": 50,
+              "cy": 52,
+              "inner": 0.62,
+              "n": 70
+            }
+          ],
+          "sfx": [
+            {
+              "text": "ピコーン",
+              "x": 24,
+              "y": 19,
+              "size": 78,
+              "rot": 10,
+              "fill": "#7fd6ff",
+              "grow": 1.08
+            }
+          ]
+        },
+        {
+          "size": "small",
+          "money": false,
+          "density": "rough",
+          "camera": "正面・顔のアップ・傾け",
+          "desc": "見せる=両手を上げて、うるっと感動する顔の大写し／隠す=体。前フリ（まじめ）",
+          "prompt_en": "Tilted close-up of the gyaru girl's moved face, both hands raised at the edges of the frame, soft focus lines. Gag manga, rough line art. 1 empty speech bubble.",
+          "bubbles": [
+            {
+              "who": "ゆうちゅす",
+              "text": "手……！\nこれで夢が\nかなう……",
+              "bx": 90.0,
+              "by": 36.0
+            }
+          ],
+          "rect": {
+            "x": 45,
+            "y": 27,
+            "w": 55,
+            "h": 26
+          },
+          "roll": -9,
+          "figures": [
+            {
+              "who": "ゆうちゅす",
+              "pose": "surprise",
+              "focus": "face",
+              "fx": 42,
+              "fy": 50,
+              "scale": 88,
+              "face": "cry"
+            }
+          ],
+          "fx": [
+            {
+              "type": "focus",
+              "cx": 42,
+              "cy": 50,
+              "inner": 0.62,
+              "n": 90
+            }
+          ],
+          "sfx": [
+            {
+              "text": "じーん",
+              "x": 54,
+              "y": 31.5,
+              "size": 52,
+              "rot": -10,
+              "fill": "#cfe8ff"
+            }
+          ]
+        },
+        {
+          "size": "small",
+          "money": false,
+          "density": "rough",
+          "camera": "俯瞰・広角・寄り",
+          "desc": "見せる=胸の前で両手を合わせ、うつむいて決意する／隠す=目。しんみりした前フリ",
+          "prompt_en": "Wide-angle high-angle close shot of the gyaru girl looking down at her own hands held together, quiet and serious mood. Gag manga setup, rough line art. 1 empty speech bubble.",
+          "bubbles": [
+            {
+              "who": "ゆうちゅす",
+              "text": "ずっと\nこの手で\nしたかった\nこと……",
+              "bx": 9.0,
+              "by": 37.0
+            }
+          ],
+          "rect": {
+            "x": 0,
+            "y": 27,
+            "w": 45,
+            "h": 26
+          },
+          "el": 50,
+          "yaw": 10,
+          "figures": [
+            {
+              "who": "ゆうちゅす",
+              "pose": "shy",
+              "focus": "waist",
+              "fx": 58,
+              "fy": 48,
+              "scale": 120,
+              "extra": [
+                [
+                  "Head",
+                  "X",
+                  12
+                ]
+              ],
+              "face": "shy"
+            }
+          ]
+        },
+        {
+          "size": "large",
+          "money": true,
+          "density": "detailed",
+          "camera": "たこ焼き目線・広角・ダッチ",
+          "desc": "見せる=手前のたこ焼き（クッション）めがけて、画面に向かって全力で飛びついてくるゆうちゅす／隠す=部屋の大部分。決めゴマ（ギャグの爆発）",
+          "prompt_en": "Dramatic tilted wide-angle shot from behind a big takoyaki on the bed: the gyaru girl leaps straight at the viewer with both arms outstretched, one leg kicked back, focus lines. Gag manga, rough line art. 1 empty spiky speech bubble.",
+          "bubbles": [
+            {
+              "who": "ゆうちゅす",
+              "text": "たこ焼き\nーーっ！！",
+              "shape": "spiky",
+              "bx": 88.0,
+              "by": 64.0
+            }
+          ],
+          "rect": {
+            "x": 30,
+            "y": 53,
+            "w": 70,
+            "h": 47
+          },
+          "stage": {
+            "yuchusu": [
+              {
+                "on": [
+                  -8,
+                  5,
+                  0
+                ],
+                "pose": "dive",
+                "yaw": -90,
+                "face": "heart"
+              }
+            ],
+            "cam": {
+              "pos": [
+                -24.5,
+                5.8,
+                7.2
+              ],
+              "aim": "yu0.head",
+              "aim_offset": [
+                0,
+                0,
+                -3.5
+              ],
+              "lens": 22,
+              "roll": 12
+            }
+          },
+          "fx": [
+            {
+              "type": "focus",
+              "cx": 55,
+              "cy": 38,
+              "inner": 0.7,
+              "n": 90
+            }
+          ],
+          "sfx": [
+            {
+              "text": "ガバッ",
+              "x": 52,
+              "y": 60,
+              "size": 96,
+              "rot": 14,
+              "fill": "#ffdd55",
+              "grow": 1.15
+            }
+          ]
+        },
+        {
+          "size": "small",
+          "money": false,
+          "density": "rough",
+          "camera": "正面・寄り",
+          "desc": "見せる=たこ焼き（クッション）を両手で持ってかじった、真顔のゆうちゅす／隠す=なし。オチ",
+          "prompt_en": "Front close shot of the gyaru girl holding a big takoyaki-shaped cushion to her mouth with both hands, deadpan face. Gag manga punchline, rough line art. 1 empty speech bubble.",
+          "bubbles": [
+            {
+              "who": "ゆうちゅす",
+              "text": "……え、\n布じゃん",
+              "bx": 11.0,
+              "by": 60.0
+            }
+          ],
+          "rect": {
+            "x": 0,
+            "y": 53,
+            "w": 30,
+            "h": 47
+          },
+          "stage": {
+            "yuchusu": [
+              {
+                "on": [
+                  0,
+                  0,
+                  0
+                ],
+                "pose": "hold",
+                "yaw": 0,
+                "extra": [
+                  [
+                    "aim",
+                    "L_Forearm",
+                    [
+                      -0.3,
+                      -0.75,
+                      0.75
+                    ]
+                  ],
+                  [
+                    "aim",
+                    "R_Forearm",
+                    [
+                      0.3,
+                      -0.75,
+                      0.75
+                    ]
+                  ]
+                ],
+                "face": "deadpan"
+              }
+            ],
+            "props": [
+              {
+                "id": "tako",
+                "type": "takoyaki",
+                "at": "yu0.face",
+                "offset": [
+                  0,
+                  -1.5,
+                  -1.55
+                ],
+                "args": {
+                  "scale": 0.7
+                }
+              }
+            ],
+            "cam": {
+              "aim": "yu0.face",
+              "aim_offset": [
+                0,
+                0,
+                -1.2
+              ],
+              "yaw": 6,
+              "el": 4,
+              "dist": 19,
+              "lens": 40
+            }
+          },
+          "sfx": [
+            {
+              "text": "もふっ",
+              "x": 21,
+              "y": 90,
+              "size": 58,
+              "rot": -8
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

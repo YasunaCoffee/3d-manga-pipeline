@@ -1,0 +1,71 @@
+{
+  "plot": "ポトケ版の試し書き。お店の朝、木の盆に並んだポトケたち。1匹がふと顔を上げ、何かに気づく。",
+  "pages": [
+    {
+      "panels": [
+        {
+          "size": "medium",
+          "money": false,
+          "density": "rough",
+          "camera": "引き・アイレベル",
+          "desc": "見せる=横一列に並んだ3匹のポトケ／隠す=お店の全景。朝の静けさ",
+          "prompt_en": "Wide eye-level shot of three small round white chick-like creatures sitting in a row. Rough manga line art, generous white space. 1 empty caption box top-right.",
+          "bubbles": [{"who": "caption", "text": "おみせの\nあさ", "bx": 92.0, "by": 6.0}],
+          "rect": {"x": 0, "y": 0, "w": 100, "h": 30},
+          "figures": [
+            {"who": "ポトケ", "pose": "sit", "fx": 25, "fy": 66, "scale": 42},
+            {"who": "ポトケ", "pose": "sit", "fx": 50, "fy": 66, "scale": 42},
+            {"who": "ポトケ", "pose": "sit", "fx": 75, "fy": 66, "scale": 42}
+          ]
+        },
+        {
+          "size": "small",
+          "money": false,
+          "density": "rough",
+          "camera": "正面バストアップ・アイレベル",
+          "desc": "見せる=まんなかの1匹の顔／隠す=ほかの2匹",
+          "prompt_en": "Front close-up of one round white chick-like creature's face, dot eyes, small triangle beak. Rough manga line art. 1 empty speech bubble.",
+          "bubbles": [{"who": "ポトケ", "text": "……ぽ", "bx": 90.0, "by": 34.0}],
+          "rect": {"x": 50, "y": 30, "w": 50, "h": 25},
+          "figures": [{"who": "ポトケ", "pose": "face", "fx": 50, "fy": 62, "scale": 115}]
+        },
+        {
+          "size": "small",
+          "money": false,
+          "density": "rough",
+          "camera": "俯瞰・引き",
+          "desc": "見せる=上から見た2匹と、そのあいだのすき間／隠す=顔",
+          "prompt_en": "High-angle pulled-back shot of two round white chick-like creatures from above, a gap between them. Rough manga line art.",
+          "bubbles": [],
+          "rect": {"x": 0, "y": 30, "w": 50, "h": 25},
+          "figures": [
+            {"who": "ポトケ", "pose": "sit", "fx": 33, "fy": 55, "scale": 45},
+            {"who": "ポトケ", "pose": "sit", "fx": 67, "fy": 55, "scale": 45}
+          ]
+        },
+        {
+          "size": "large",
+          "money": true,
+          "density": "detailed",
+          "camera": "アオリ・寄り",
+          "desc": "見せる=顔を上げたポトケ、頭のもこもこ／隠す=見上げている先。決めゴマ",
+          "prompt_en": "Low-angle close shot of one round white chick-like creature looking up, tuft on its head prominent. Rough manga line art, the one carefully drawn face on the page. 1 empty spiky speech bubble.",
+          "bubbles": [{"who": "ポトケ", "text": "ぽと！", "shape": "spiky", "bx": 92.0, "by": 60.0}],
+          "rect": {"x": 40, "y": 55, "w": 60, "h": 45},
+          "figures": [{"who": "ポトケ", "pose": "stand", "fx": 50, "fy": 60, "scale": 80}]
+        },
+        {
+          "size": "small",
+          "money": false,
+          "density": "rough",
+          "camera": "背後・アイレベル",
+          "desc": "見せる=小さな背中としっぽ／隠す=何を見ているか",
+          "prompt_en": "Eye-level back view of one round white chick-like creature, small tail visible, looking away. Rough manga line art. 1 empty caption box.",
+          "bubbles": [{"who": "caption", "text": "つづく", "bx": 20.0, "by": 92.0}],
+          "rect": {"x": 0, "y": 55, "w": 40, "h": 45},
+          "figures": [{"who": "ポトケ", "pose": "back", "fx": 50, "fy": 62, "scale": 55}]
+        }
+      ]
+    }
+  ]
+}
