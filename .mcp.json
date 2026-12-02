@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "blender": {
-      "command": "/Users/yasunamiura/.local/bin/uvx",
+      "command": "uvx",
       "args": ["mcp-for-blender"],
       "env": {
         "BLENDER_HOST": "localhost",
